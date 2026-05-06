@@ -1,5 +1,5 @@
 import axios from "axios";
-const BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:5000/api";
+const BASE_URL = process.env.REACT_APP_API_URL || "https://agri-price-predict-be.vercel.app/api";
 const api = axios.create({ baseURL:BASE_URL, timeout:12000 });
 
 export const fetchDashboard    = () => api.get("/dashboard").then(r=>r.data);
